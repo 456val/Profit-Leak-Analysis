@@ -1,0 +1,6 @@
+product_id,name,category,brand,supplier_id,cost_price,sell_price,barcode,reorder_level,unit
+101,Peak Milk 1L,Dairy,Peak,1,1200,1500,8711200456789,50,L
+102,Milo 500g,Beverages,Nestlé,2,1800,2200,7613035467890,40,kg
+103,Golden Penny Sugar 1kg,Grocery,Golden Penny,3,650,850,6156001234567,60,kg
+104,Heineken Lager 60cl,Alcoholic Beverages,Heineken,4,700,1000,8712000023456,80,bottle
+105,Coca-Cola 50cl,Soft Drinks,Coca-Cola,5,180,300,5449000123456,100,bottle

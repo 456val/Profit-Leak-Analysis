@@ -1,0 +1,6 @@
+supplier_id,name,contact_name,phone,email,expected_delivery_days
+1,FrieslandCampina Nigeria,Adewale Johnson,+2348031123344,sales@frieslandcampina.ng,7
+2,Nestlé Nigeria Plc,Chioma Okeke,+2348095542211,orders@nestle.ng,5
+3,Dangote Sugar Refinery,Sadiq Bello,+2348074432219,distribution@dangotesugar.com,10
+4,Nigerian Breweries Plc,Funke Adebayo,+2348029987744,supply@nbplc.com,8
+5,Coca-Cola Bottling Co.,Ibrahim Musa,+2348056678899,logistics@cocacola.ng,6
