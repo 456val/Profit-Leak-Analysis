@@ -94,15 +94,15 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 - 
 ## Installation & Setup
 
-# Clone the repository
+### Clone the repository
 git clone https://github.com/your-username/profit-leak-detection-supply-chain.git
 cd profit-leak-detection-supply-chain
 
-# Install dependencies
+### Install dependencies
 cd profit_leak_system
 pip install -r requirements.txt
 
-# Run the Streamlit app
+### Run the Streamlit app
 streamlit run app.py
 
 ## Usage
