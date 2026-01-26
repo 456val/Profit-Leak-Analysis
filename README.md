@@ -5,15 +5,12 @@
 ![Python](https://img.shields.io/badge/python-3.10-blue)
 ![Streamlit](https://img.shields.io/badge/streamlit-v1.30-orange)
 
----
-
 ## Overview
 
 Retailers often lose millions yearly due to stockouts, overstocking, and expired inventory. This project provides a **data-driven dashboard** that identifies key supply chain inefficiencies, quantifies their impact, and suggests actionable recommendations to reduce losses and improve operational efficiency.  
 
 > “You can’t fix what you can’t see.” This dashboard turns raw inventory and sales data into a clear picture of where revenue leaks occur.
 
----
 
 ## Problem Statement
 
@@ -26,8 +23,6 @@ Stores frequently face challenges like:
 
 These issues directly affect revenue, customer satisfaction, and operational efficiency. The goal was to **identify the top sources of profit loss and provide actionable insights**.
 
----
-
 ## Features
 
 - **Stockout Analysis:** Identify products and stores most affected by stockouts.  
@@ -35,8 +30,6 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 - **Expired Inventory Tracking:** Highlight recurring expired products by store and product.  
 - **Lost Revenue Estimation:** Quantify revenue losses due to stockouts and expiry.  
 - **Interactive Dashboard:** Explore insights via filters, charts, and time-based analysis.  
-
----
 
 ## Methodology
 
@@ -55,27 +48,28 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 4. **Insights & Recommendations:**  
    Derived practical recommendations to improve inventory allocation, reduce losses, and optimize operations.
 
----
-
 ## Screenshots / Demo
 
+**Lost Revenue**  
+<img width="958" height="446" alt="inventory_executive_summary" src="https://github.com/user-attachments/assets/2247e6b3-88ac-4f2f-aa8e-9b7ed3ec2f6d" />
+
 **Daily Stockout Trend**  
-![Daily Stockout](image/SS1.png)  
-*Shows daily stockouts across all stores — peak days highlighted.*
+
+<img width="944" height="440" alt="stockout1" src="https://github.com/user-attachments/assets/43d343eb-2a41-499a-a970-a98c6887f8ae" />
+<img width="941" height="434" alt="stockout2" src="https://github.com/user-attachments/assets/03089454-0ed1-4c47-a4a0-aa849d7126c7" />
+<img width="956" height="425" alt="stockout3" src="https://github.com/user-attachments/assets/0172bd5c-3ea6-484f-b5dc-d484d1fa3285" />
+<img width="956" height="453" alt="Screenshot 2026-01-26 013237" src="https://github.com/user-attachments/assets/96901a98-eaca-4ae0-9439-82a85aed26e8" />
+ 
+*Shows stockouts across all stores — peak days highlighted.*
 
 **Overstock Risk Analysis**  
-![Overstock Risk](image/SS2.png)  
+<img width="959" height="445" alt="inventory_overstock_risk" src="https://github.com/user-attachments/assets/9797e939-f8c5-4e06-b61e-c764cd35c537" />
+
 *Highlights products at risk of overstocking and potential holding cost impact.*
 
 **Expired Inventory Dashboard**  
-![Expired Inventory](image/SS3.png)  
+<img width="960" height="451" alt="inventory_expired_risk" src="https://github.com/user-attachments/assets/c4d3f1ad-f401-4efb-a7e5-33d5c91cd8fd" />
 *Identifies recurring expired products by store and SKU.*
-
-**Lost Revenue Heatmap**  
-![Lost Revenue](image/SS4.png)  
-*Visualizes revenue lost due to stockouts and expired products.*
-
----
 
 ## Key Insights
 
@@ -84,7 +78,6 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 - **Expired Products:** Recurring expired items accounted for ₦500,000 annual loss in multiple stores.  
 - **Time & Day Patterns:** Stockouts peaked on Fridays; weekends had lower activity but some stores showed weekend spikes, indicating inconsistent demand forecasting.  
 
----
 
 ## Recommendations
 
@@ -93,17 +86,12 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 - **Resource & Staffing Planning:** Align staff and stock replenishment with peak demand periods to improve efficiency.  
 - **Predictive Monitoring:** Extend the dashboard to include alerts for high-risk products or stores.
 
----
-
 ## Technologies / Tools
 
 - **Python:** Pandas, NumPy for data analysis  
 - **Streamlit:** Interactive dashboard  
-- **Matplotlib & Plotly:** Visualizations  
-- **GitHub:** Version control  
-
----
-
+- **Matplotlib & Plotly:** Visualizations
+- 
 ## Installation & Setup
 
 # Clone the repository
@@ -126,33 +114,7 @@ Once the Streamlit app is running, you can:
 - Identify products causing highest losses.  
 - Explore visual insights to optimize inventory, reduce waste, and improve revenue.
 
-MIT License
-
-Copyright (c) 2026 [Your Name]
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-## Contact
-
-Valerie Kelechukwu  
-Email: valeriekelechukwu14@gmal.com
-LinkedIn: [linkedin.com/in/valerie-kelechukwu](https://linkedin.com/in/valerie-kelechukwu)
-
+## 📄 License
+This project is open-source and licensed under the **MIT License**.  
 
 
