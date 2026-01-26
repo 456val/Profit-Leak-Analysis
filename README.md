@@ -95,7 +95,7 @@ These issues directly affect revenue, customer satisfaction, and operational eff
 ## Installation & Setup
 
 ### Clone the repository
-git clone https://github.com/your-username/profit-leak-detection-supply-chain.git
+git clone https://github.com/456val/profit-leak-detection-supply-chain.git
 cd profit-leak-detection-supply-chain
 
 ### Install dependencies
