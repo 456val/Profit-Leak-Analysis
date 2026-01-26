@@ -1,0 +1,16 @@
+,inventory_id,product_id,batch_number,expiry_date,quantity_on_hand,location,days_to_expiry,store_id,expected_daily_demand,overstock_risk,overstock_flag,expiry_risk,sell_price
+0,1,101,101-B1,2025-05-13,441,Central Warehouse,-19,2,184.0,3937,1,1,1500
+1,2,101,101-B2,2025-11-12,553,Central Warehouse,164,2,184.0,-29623,0,0,1500
+2,3,101,101-B3,2025-10-26,524,Port Harcourt Outlet,147,4,179.0,-25789,0,0,1500
+3,4,102,102-B1,2025-05-20,551,Abuja Main Store,-12,1,178.0,2687,1,1,2200
+4,5,102,102-B2,2025-03-22,564,Lagos Flagship,-71,3,195.0,14409,1,1,2200
+5,6,102,102-B3,2025-09-05,469,Central Warehouse,96,2,181.0,-16907,0,0,2200
+6,7,103,103-B1,2025-05-12,468,Port Harcourt Outlet,-20,4,187.0,4208,1,1,850
+7,8,103,103-B2,2025-06-18,319,Lagos Flagship,17,3,201.0,-3098,0,1,850
+8,9,103,103-B3,2025-10-27,434,Central Warehouse,148,2,184.0,-26798,0,0,850
+9,10,104,104-B1,2025-12-21,455,Lagos Flagship,203,3,202.0,-40551,0,0,1000
+10,11,104,104-B2,2025-12-03,673,Port Harcourt Outlet,185,4,180.0,-32627,0,0,1000
+11,12,104,104-B3,2025-03-22,487,Port Harcourt Outlet,-71,4,180.0,13267,1,1,1000
+12,13,105,105-B1,2025-03-26,310,Port Harcourt Outlet,-67,4,177.0,12169,1,1,300
+13,14,105,105-B2,2025-03-25,334,Abuja Main Store,-68,1,179.0,12506,1,1,300
+14,15,105,105-B3,2025-02-24,404,Port Harcourt Outlet,-97,4,177.0,17573,1,1,300

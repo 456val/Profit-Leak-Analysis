@@ -1,0 +1,5 @@
+,store_location,total_stockout_days,total_days_observed,time_stockout_rate
+0,Abuja Main Store,672,672,100.0
+1,Central Warehouse,4,672,0.5952380952380952
+2,Lagos Flagship,672,672,100.0
+3,Port Harcourt Outlet,672,672,100.0
