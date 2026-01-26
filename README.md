@@ -1,4 +1,4 @@
-# Profit Leak Detection – Supply Chain
+**Profit Leak Detection – Supply Chain**
 
 **Detect hidden profit leaks in retail stores by analyzing inventory, stockouts, and expired products.**
 
